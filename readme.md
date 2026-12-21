@@ -2,7 +2,7 @@
 
 Companion software for the paper _On Optimality and Design Using Sontag's Formula_ by **Boris Lohmann and Joscha F. Bongard**.
 
-This is simple set of Python functionality for designing and implementing Sontag-type (and related) controllers symbolically, with a simulation benchmark on a magnetic levitation system. This software Can be used to reproduce and inspect the paper's plots, as well as inspire new designs or applications by offering modular functionality.
+This is a simple set of Python functionality for designing and implementing Sontag-type (and related) controllers symbolically, with a simulation benchmark on a magnetic levitation system. This software Can be used to reproduce and inspect the paper's plots, as well as inspire new designs or applications by offering modular functionality.
 
 [**Read about the eight compared controller designs**](controllers.py) ·
 [**Reproduce the figures**](#reproduce-the-figures) ·
