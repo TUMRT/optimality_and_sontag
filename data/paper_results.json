@@ -1,0 +1,123 @@
+{
+  "data_file": "paper_results.npz",
+  "data_sha256": "71a71040ced09817c31aaba3f2099d2519c048b5e4a6dbeea758e8af216f9815",
+  "description": "Unrestricted MagLev simulation, 2,700 initial gaps per controller. The snapshot contains all fields required to regenerate the published panels.",
+  "fields": {
+    "initial_gap": "Initial gap in metres",
+    "names": "Controller IDs in paper order. hjb_N4 and hjb_N6 denote Gradient feedback.",
+    "<id>__cost": "Quadratic cost. Incomplete trajectories have NaN.",
+    "<id>__status": "Termination code from config.status_codes",
+    "<id>__stable": "Recovered within the final time window",
+    "<id>__connected": "Consecutive recovered samples containing the equilibrium"
+  },
+  "reference": "sontag_flatness",
+  "reference_selection": "Largest consecutive recovered interval containing 12 mm on the complete primary grid",
+  "config": {
+    "horizon": 2.0,
+    "hold": 0.001,
+    "substeps": 2,
+    "settle_window": 0.1,
+    "position_tolerance": 1e-05,
+    "velocity_tolerance": 0.001,
+    "current_tolerance": 0.001,
+    "voltage_limits": null,
+    "reference_state": [
+      0.012,
+      0.0,
+      2.2037686928658453
+    ],
+    "reference_voltage": 4.6719896288755915,
+    "Q": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "R": [
+      [
+        1.0
+      ]
+    ],
+    "design_coefficient_sha256": "4b96e8dca43448562c3bd196ac9561e8e846d6b074b6b4b50419238f3110ffaf",
+    "initial_condition": "physical [s0, 0, target-equilibrium current]",
+    "cost": "(h/2) sum(e_k.T Q e_k + applied_voltage_deviation_k.T R applied_voltage_deviation_k)",
+    "recovery": "all RK4 substep endpoints in final window satisfy coordinate tolerances",
+    "diagnostics": "Vdot at control instants immediately before/after update; tolerance 1e-10*max(1,abs(a))",
+    "origin": "analytic equilibrium closed exactly; no small-state deadband",
+    "domain": {
+      "gap_m": "strictly positive",
+      "current_A": "> 0.011047375952059239",
+      "D": "finite, strictly positive",
+      "gap_inductance_derivative": "negative",
+      "escape_gap_m": 1.0,
+      "escape_speed_m_s": 100.0,
+      "escape_current_A": 1000.0
+    },
+    "status_codes": {
+      "0": "completed",
+      "1": "controller_failure",
+      "2": "contact",
+      "3": "fit_pole_or_current_branch",
+      "4": "constitutive_domain",
+      "5": "nonfinite",
+      "6": "computational_escape"
+    },
+    "numpy": "1.26.0",
+    "scipy": "1.15.3",
+    "python": "3.10.12"
+  },
+  "original_sources": {
+    "data_file": "maglev_plot_data.npz",
+    "manifest_sha256": "53df403407bc9dac50c7751e395342e1f68c768fd72a1ce198ccf6a1587f97d9",
+    "script_sha256": "8bfb15302cfc82bf9545aef9655670dba6ee543e545e0e1ecfdda2659c07d899",
+    "source_files": {
+      "results/mag-lev/clf_position_slice_20261118_full_extent/unlimited/simulation.npz": "52a5dc5522956af21470d2a9e09767e4b57a587fe13e6a62861aa815c7578166",
+      "results/mag-lev/clf_position_slice_20261118_full_extent/unlimited/config.json": "9f841d45a14a1559d6a88a12c29f53cf6464927046d0c817f8de93e25796db83",
+      "generated_code/mag-lev/clf_position_slice_20261117/coefficients.json": "62d9fa09da1e8e821bd614d7c4ad9b299e7d824650890f8f980bc6d6c447d756",
+      "results/mag-lev/clf_position_slice_20261118_full_extent/presentation_revisions/readability_20261118/source/studies/mag_lev/plot_clf_position_slice.py": "4c1a2b9c7d7a2868c954f22e73994067d093315349f014b8ca1b0f8992e42abd"
+    },
+    "figure_files": {
+      "maglev_cost_overview.pdf": {
+        "width_mm": 83,
+        "height_mm": 50,
+        "sha256": "f74a80ff95677381ee9daca7168ecc2bf156c88bd19f7ac2e8d9c211af392c2c"
+      },
+      "maglev_cost_detail.pdf": {
+        "width_mm": 83,
+        "height_mm": 45,
+        "sha256": "ab6a1be729a6fc64f16c6cf33cc59e9b102b4d356a356894bf80c77bace15fb3"
+      },
+      "maglev_recovery_slice.pdf": {
+        "width_mm": 83,
+        "height_mm": 80,
+        "sha256": "6f74c6ea78665bac6ff0c0fcbd937c1866a7172e9127c9687a110fefb93cb689"
+      },
+      "maglev_cost_overview_without_n6.pdf": {
+        "width_mm": 83,
+        "height_mm": 50,
+        "sha256": "a8572b093b50f9ff14544fe6ef01135bff9b05709d960afb9966d17d4e119cea"
+      },
+      "maglev_cost_detail_without_n6.pdf": {
+        "width_mm": 83,
+        "height_mm": 45,
+        "sha256": "88340b8a5ded769fa30bb27e7862d61382f5c4efaf83b4a737e91a2d544f882c"
+      },
+      "maglev_recovery_slice_without_n6.pdf": {
+        "width_mm": 83,
+        "height_mm": 80,
+        "sha256": "57d5d9a507f7a1c58016829bdf8603a05a61f4b63f3e6f2d0a3a18f433e50344"
+      }
+    }
+  }
+}

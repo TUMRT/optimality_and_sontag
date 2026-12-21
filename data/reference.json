@@ -1,0 +1,134 @@
+{
+  "gap_m": [0.003, 0.012, 0.02, 0.020200000000000003, 0.04],
+  "controllers": ["LQR", "sontag_quadratic", "sontag_flatness", "flatness_direct", "sontag_N4", "gradient_N4", "sontag_N6", "gradient_N6"],
+  "cases": {
+    "unlimited": {
+      "archive_path": "results/mag-lev/clf_position_slice_20261118_full_extent/unlimited/simulation.npz",
+      "archive_sha256": "52a5dc5522956af21470d2a9e09767e4b57a587fe13e6a62861aa815c7578166",
+      "full_outcomes_sha256": {
+        "LQR": "1b64824461a3f44f1e14bab1a9d44d80228f766f0c8a8425f7cd47e65737e960",
+        "sontag_quadratic": "d7c848e464350fda91d838d018d69c7a71d16a930ad76483ac87af9f8a6d7d9e",
+        "sontag_flatness": "03728cdab9d867a1faddfd15df3b91114c65b63857c59aa5e880851ce4a7e77b",
+        "flatness_direct": "b1b6b184307ef1bce5f8a765b23a80bdbf0b9d38cd69044df8f573eb4f521135",
+        "sontag_N4": "a59938dc250be53d8e4bb89506738764eab328c9968f8481de6f66ed9452f26b",
+        "gradient_N4": "93bb3173dff4b3d2d2eaedde9bd19fe29a27dd9189c937820e8e56b018552492",
+        "sontag_N6": "3e419e2c4774e89c172c11c5222f10059ff589f1a835260bfcebe9c7bd8d3c7f",
+        "gradient_N6": "f68f077856314d62a7d5754972ce7f05fd931bad657a17e2a36c69d726118ea0"
+      },
+      "probes": {
+        "LQR": {
+          "status": [0, 0, 0, 0, 6],
+          "recovered": [true, true, true, true, false],
+          "cost": [1.0940340651261156, 0.0, 1.019561353811873, 1.0970585680314202, null],
+          "clipped": [false, false, false, false, false]
+        },
+        "sontag_quadratic": {
+          "status": [0, 0, 0, 0, 2],
+          "recovered": [true, true, true, true, false],
+          "cost": [1.3302018592536207, 0.0, 0.8261373658701903, 0.8748387104617529, null],
+          "clipped": [false, false, false, false, false]
+        },
+        "sontag_flatness": {
+          "status": [0, 0, 0, 0, 0],
+          "recovered": [true, true, true, true, true],
+          "cost": [1.031537148387584, 0.0, 0.8224694186619916, 0.8682488021725906, 34.781588831633144],
+          "clipped": [false, false, false, false, false]
+        },
+        "flatness_direct": {
+          "status": [2, 0, 0, 0, 0],
+          "recovered": [false, true, true, true, true],
+          "cost": [null, 0.0, 0.8398188790167547, 0.8892298990649378, 56.46268107499628],
+          "clipped": [false, false, false, false, false]
+        },
+        "sontag_N4": {
+          "status": [0, 0, 0, 2, 2],
+          "recovered": [true, true, true, false, false],
+          "cost": [0.9865372729553529, 0.0, 0.9511909646985249, null, null],
+          "clipped": [false, false, false, false, false]
+        },
+        "gradient_N4": {
+          "status": [0, 0, 0, 0, 6],
+          "recovered": [true, true, true, true, false],
+          "cost": [1.0237903048782495, 0.0, 0.7979032010719201, 0.8423485062105016, null],
+          "clipped": [false, false, false, false, false]
+        },
+        "sontag_N6": {
+          "status": [0, 0, 0, 0, 6],
+          "recovered": [true, true, true, true, false],
+          "cost": [0.9661027193101187, 0.0, 0.7880305151519864, 0.8343947251159807, null],
+          "clipped": [false, false, false, false, false]
+        },
+        "gradient_N6": {
+          "status": [0, 0, 0, 0, 3],
+          "recovered": [true, true, true, true, false],
+          "cost": [0.9527123472659014, 0.0, 0.7872951542173897, 0.8340233144532215, null],
+          "clipped": [false, false, false, false, false]
+        }
+      }
+    },
+    "voltage_0_10": {
+      "archive_path": "results/mag-lev/clf_position_slice_20261118_full_extent/voltage_0_10/simulation.npz",
+      "archive_sha256": "df6d24b431c6114cf69fdbcb922aad5a2b44661133c16aa23e048a97c87c34c6",
+      "full_outcomes_sha256": {
+        "LQR": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "sontag_quadratic": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "sontag_flatness": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "flatness_direct": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "sontag_N4": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "gradient_N4": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "sontag_N6": "f37fffa21434be43903b5458cb01696f3ad0ec4d93340c1f9d7ce890a013f55b",
+        "gradient_N6": "149b4975ddc714fe070641d56d593bddf35916b4159808003ea7a2f9112ad2b3"
+      },
+      "probes": {
+        "LQR": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.4139966133517907, 1.6411718656851129, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "sontag_quadratic": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0156895005904916, 1.1492862095034653, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "sontag_flatness": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0229643877624606, 1.1559262266877965, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "flatness_direct": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0157762893295492, 1.1497945114640937, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "sontag_N4": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0805380894442467, 1.20910550300185, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "gradient_N4": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0183601238231623, 1.151820522617039, null],
+          "clipped": [true, false, true, true, true]
+        },
+        "sontag_N6": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0416174045322675, 1.1898393912226768, null],
+          "clipped": [true, false, true, true, false]
+        },
+        "gradient_N6": {
+          "status": [2, 0, 0, 0, 6],
+          "recovered": [false, true, true, true, false],
+          "cost": [null, 0.0, 1.0550751036180603, 1.2286501757180386, null],
+          "clipped": [true, false, true, true, true]
+        }
+      }
+    }
+  }
+}
